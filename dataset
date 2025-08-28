@@ -1,0 +1,18 @@
+dataset/README.md
+
+  # Low-Light Images Dataset
+
+This folder contains original low-light images collected in our laboratory.
+
+## Dataset Information:
+- Format: [JPG/PNG]
+- Total images: [number]
+- Resolution: [resolution]
+- Captured with: [camera/equipment info]
+
+## Usage:
+These images are used for low-light enhancement research. 
+Please cite our paper when using this dataset.
+
+## Citation:
+[Your paper citation will be added here]
